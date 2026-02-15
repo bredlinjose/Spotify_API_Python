@@ -1,0 +1,17 @@
+users:
+  - username: "admin"
+    password: "adminpass"
+    roles:
+      - "admin"
+      - "superuser"
+    profile:
+      email: "admin@example.com"
+      phone: "+1234567890"
+
+  - username: "editor"
+    password: "editpass"
+    roles:
+      - "editor"
+    profile:
+      email: "editor@example.com"
+      phone: "+9876543210"

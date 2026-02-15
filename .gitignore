@@ -1,0 +1,16 @@
+/reports
+.env/
+/venv
+/.venv
+/tests/reports
+/tests/__pycache__
+/.idea
+/.pytest_cache
+/__pycache__
+/reports/allure-results
+/reports/allure-report
+/reports/html-report
+
+.env
+tokens.json
+tokens.json/
